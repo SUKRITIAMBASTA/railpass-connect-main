@@ -23,9 +23,9 @@ export default function Navbar() {
         <div className="flex items-center gap-6">
           <Link href="/" className="flex items-center gap-2.5 group">
             <div className="rounded-lg overflow-hidden shadow-lg shadow-primary/20 group-hover:scale-110 transition-transform bg-white">
-              <img 
-                src="/logo.png" 
-                alt="RailPass Connect" 
+              <img
+                src="/logo.png"
+                alt="RailPass Connect"
                 className="h-8 w-8 object-contain"
               />
             </div>
@@ -56,9 +56,9 @@ export default function Navbar() {
                 </Button>
               )}
               <div className="h-6 w-px bg-white/20 mx-1" />
-              <Button 
-                variant="ghost" 
-                size="icon" 
+              <Button
+                variant="ghost"
+                size="icon"
                 onClick={handleSignOut}
                 className="rounded-full hover:bg-destructive/10 hover:text-destructive"
               >
